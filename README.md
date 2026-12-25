@@ -12,7 +12,7 @@ The system includes:
   The ROM is not included.
 
 ## Setup
-1. Download `CTNet_DI.zip` from Releases and extract it anywhere.
+1. Download `CTNet_v0.3.zip` from Releases and extract it anywhere.
 2. Double-click `PLAY.bat`.
    - The first time, it may install the Microsoft Visual C++ runtime.
      Windows will ask for permission: press Yes.
@@ -39,4 +39,4 @@ Press Escape to open the menu, then go to the Lobby tab.
 ## Troubleshooting
 - If the game crashes, send `ctnet_eos.log`, `ctnet_eos.prev.log` and
   `ctnet_crashes.log` from the game folder to my discord or make an *issue*.
-- Everyone needs the same version so make sure your version is the same, current name *DI*.
+- Everyone needs the same version so make sure your version is the same, current name *v0.3*.

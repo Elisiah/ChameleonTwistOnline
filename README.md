@@ -12,7 +12,7 @@ The system includes:
   The ROM is not included.
 
 ## Setup
-1. Download `CTNet_v0.3.zip` from Releases and extract it anywhere.
+1. Download `CTNet_v0.3.1.zip` from Releases and extract it anywhere.
 2. Double-click `PLAY.bat`.
    - The first time, it may install the Microsoft Visual C++ runtime.
      Windows will ask for permission: press Yes.
@@ -32,11 +32,11 @@ Press Escape to open the menu, then go to the Lobby tab.
 
 ### Modes
 - **Co-op:** play through the main game together with collision on [In testing]
-- **Battle:** [WIP]
+- **Battle:** currently relaunches both player's recompilations to simulate one player "owning the console" - may be hard to leave and go back to a normal lobby
 - **Race:** click Race to set up the lobby, then when everyone is in you may "Start Race"
   Race mode handles up to 16 players, all playing their own world where the visuals of other runners can be seen on screen.
 
 ## Troubleshooting
 - If the game crashes, send `ctnet_eos.log`, `ctnet_eos.prev.log` and
   `ctnet_crashes.log` from the game folder to my discord or make an *issue*.
-- Everyone needs the same version so make sure your version is the same, current name *v0.3*.
+- Everyone needs the same version so make sure your version is the same, current name *v0.3.1*.
